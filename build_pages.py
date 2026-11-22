@@ -311,7 +311,7 @@ def sprite_svg():
 
 def head(title, desc, depth, canonical, og_extra=''):
     p = pth(depth, '')
-    can = 'https://alexautoperfomance-ctrl.github.io/sibnordmodul-site/' + ('' if canonical == 'index.html' else canonical)
+    can = 'https://sibnordmodul.ru/' + ('' if canonical == 'index.html' else canonical)
     return f'''<!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
